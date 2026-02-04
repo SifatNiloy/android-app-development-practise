@@ -1,0 +1,13 @@
+# Dependencies
+**/node_modules/
+
+# Expo files
+**/.expo/
+
+# Build artifacts (optional but recommended)
+**/dist/
+**/android/build/
+**/ios/build/
+
+# Local environment variables
+.env*.local
